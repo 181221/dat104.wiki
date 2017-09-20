@@ -1,6 +1,6 @@
 Velkommen til dat104 wiki, her får du en oversikt over oppgavene mine i faget!
 
-### Innhold
+# Innhold
 
 ## Lab 2
 * <a href="https://github.com/h181221/dat104/tree/master/lab2/lab2_Oppgave5">Oppgave 5 - Valutaveksling </a>
