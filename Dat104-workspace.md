@@ -1,6 +1,17 @@
-Welcome to the dat104 wiki!
+Velkommen til dat104 wiki, her får du en oversikt over oppgavene mine i faget!
 
 ### Innhold
+
+## Lab 2
+* <a href="https://github.com/h181221/dat104/tree/master/lab2/lab2_Oppgave5">Oppgave 5 - Valutaveksling </a>
+* <a href="https://github.com/h181221/dat104/tree/master/lab2/lab2_Oppgave6">Oppgave 6 - Temperaturomregning</a>
+## Lab 3
+* <a href="https://github.com/h181221/dat104/tree/master/lab3/lab3_Oppgave1">Oppgave 1 - EscapeHTML</a>
+* <a href="https://github.com/h181221/dat104/tree/master/lab3/lab3_Oppgave2">Oppgave 2 - Stem Paa Parti</a>
+* <a href="https://github.com/h181221/dat104/tree/master/lab3/lab3_Oppgave2b">Oppgave 2b - Stem Paa Parti</a>
+* <a href="https://github.com/h181221/dat104/tree/master/lab3/lab3_Oppgave2">Oppgave 3 - Velg Spraak</a>
+* <a href="https://github.com/h181221/dat104/tree/master/lab3/lab3_Oppgave4">Oppgave 4 - Cookies</a>
+## Oblig 1 - Handleliste
 * <a href="https://github.com/h181221/dat104/tree/master/obligs/ob1/oppgave1">Oblig 1 - Handleliste app</a>
- <p>I denne applikasjonen kan brukeren registere seg og vil da få en handleliste hvor brukeren kan legge til varer.</p>
+   <p>I denne applikasjonen kan brukeren registere seg og vil da få en handleliste hvor brukeren kan legge til varer.</p>
 
