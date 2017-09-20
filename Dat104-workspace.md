@@ -2,10 +2,10 @@ Velkommen til dat104 wiki, her får du en oversikt over oppgavene mine i faget!
 
 # Innhold
 
-## Lab 2
+## Lab 2 - Servlets og brukerinput
 * <a href="https://github.com/h181221/dat104/tree/master/lab2/lab2_Oppgave5">Oppgave 5 - Valutaveksling </a>
 * <a href="https://github.com/h181221/dat104/tree/master/lab2/lab2_Oppgave6">Oppgave 6 - Temperaturomregning</a>
-## Lab 3
+## Lab 3 - Brukerinput PRG Cookies Cahcing
 * <a href="https://github.com/h181221/dat104/tree/master/lab3/lab3_Oppgave1">Oppgave 1 - EscapeHTML</a>
 * <a href="https://github.com/h181221/dat104/tree/master/lab3/lab3_Oppgave2">Oppgave 2 - Stem Paa Parti</a>
 * <a href="https://github.com/h181221/dat104/tree/master/lab3/lab3_Oppgave2b">Oppgave 2b - Stem Paa Parti</a>
