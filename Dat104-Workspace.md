@@ -13,5 +13,6 @@ Velkommen til dat104 wiki, her får du en oversikt over oppgavene mine i faget!
 * <a href="https://github.com/h181221/dat104/tree/master/lab3/lab3_Oppgave4">Oppgave 4 - Cookies</a>
 ## Oblig 1 - Handleliste
 * <a href="https://github.com/h181221/dat104/tree/master/obligs/ob1/oppgave1">Oblig 1 - Handleliste app</a>
-   <p>I denne applikasjonen kan brukeren registere seg og vil da få en handleliste hvor brukeren kan legge til varer.</p>
+   <p>I denne applikasjonen kan brukeren registere seg og vil da få en handleliste hvor brukeren kan legge til varer.  
+      Jeg har også implementert SHA1 hashing på passord.</p>
 
