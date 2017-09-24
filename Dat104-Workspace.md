@@ -17,4 +17,6 @@ Velkommen til dat104 wiki, her får du en oversikt over oppgavene mine i faget!
       Jeg har også implementert SHA1 hashing på passord.</p>
 
 ## Tillegg - Stuff 
-* <a href="https://github.com/h181221/dat104/blob/master/SHA1-Hashing/Kryptografi/src/no/hvl/dat104/Hashing/SHA1.java">SHA1 - Hashing </a> <p>Hashing av passord</p>
+* <a href="https://github.com/h181221/dat104/blob/master/SHA1-Hashing/Kryptografi/src/no/hvl/dat104/Hashing/SHA1.java">SHA1 - Hashing </a>   <p>Hashing av passord</p>
+
+* <a href="https://github.com/h181221/dat104/tree/master/JSPMailer">JSP Mailer</a>  <p>Send Mail Med JSP</p>
