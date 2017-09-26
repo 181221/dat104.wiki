@@ -20,3 +20,7 @@ Velkommen til dat104 wiki, her får du en oversikt over oppgavene mine i faget!
 * <a href="https://github.com/h181221/dat104/tree/master/SHA1-Hashing">SHA1 - Hashing </a>   <p>Hashing av passord - Om du vil ha en sikrere hashing bruk denne MessageDigest md = MessageDigest.getInstance("SHA-512");</p>
 
 * <a href="https://github.com/h181221/dat104/tree/master/JSPMailer">JSP Mailer</a>  <p>Send Mail Med JSP</p>
+
+* <a href="https://github.com/h181221/dat104/tree/master/BrukerSystem">BrukerSystem - Reset Passord - JSP Mail</a><p> Innlogging system med 
+  resetting av passord med JSP  Mail og SHA 512 HASHING. Sjekk det ut!</p>
+ 
