@@ -1,9 +1,8 @@
-<li>[Lab 2 - Servlets og brukerinput](#oblig-1---handleliste)</li>
-<li>Lab 3 - Brukerinput PRG Cookies Cahcing</li>
-<li>Oblig 1 - Handleliste</li>
-<li>Tillegg - Stuff</li>
-<ul>
- <li>SHA1 - Hashing</li>
- <li>JSP Mailer</li>
- <li>BrukerSystem - Reset Passord - JSP Mail</li>
-</ul>
+* [Lab 2 - Servlets og brukerinput](#lab-2---servlets-og-brukerinput)
+* [Lab 3 - Brukerinput PRG Cookies Cahcing](#lab-3---brukerinput-prg-cookies-cahcing)
+* [Oblig 1 - Handleliste](#oblig-1---handleliste)
+* [Tillegg - Stuff](#tillegg---stuff)
+  * SHA1 - Hashing
+  * JSP Mailer
+  * BrukerSystem - Reset Passord - JSP Mail
+
